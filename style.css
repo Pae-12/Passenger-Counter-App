@@ -1,0 +1,57 @@
+body {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.329), rgba(255, 255, 255, 0.329)), url(bus\ stop.jpg);
+    background-size: cover;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    height: 100vh;
+    overflow: hidden;
+}
+
+div {
+    font-family: "Comfortaa", sans-serif;
+}
+
+h1 {
+    margin-top: 20px;
+    color: rgb(84, 112, 65);
+}
+
+h2 {
+    margin-top: 2rem;
+    color: rgb(124, 79, 87);
+}
+
+h3 {
+    color: rgb(90, 88, 88);
+    font-size: 3rem;
+    margin-top: 20px;
+}
+
+p {
+    color: rgb(87, 74, 52);
+}
+
+button {
+    padding: 1rem;
+    border-radius: 10px;
+    border: none;
+    margin: 1rem;
+    transition: all 0.3s ease;
+    color: rgb(119, 116, 111);
+    font-family: "Comfortaa", sans-serif;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.1);
+    border: 2px solid rgb(226, 226, 241);
+}
+
+#increment-btn {
+    background-color: pink;
+}
+
+#save-btn {
+    background-color: rgb(203, 235, 155);
+}
